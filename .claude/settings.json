@@ -5,7 +5,10 @@
       "Bash(node -e ' *)",
       "Bash(cp ouro-endowment.html \"C:\\\\Users\\\\Pichau\\\\Desktop\\\\Ouro\\\\index.html\")",
       "Bash(cp \"ouro-endowment-standalone.html\" \"C:\\\\Users\\\\Pichau\\\\Desktop\\\\Ouro\\\\index.html\")",
-      "Bash(node check.js)"
+      "Bash(node check.js)",
+      "Bash(where magick *)",
+      "Bash(where convert *)",
+      "Bash(magick -version)"
     ]
   }
 }
