@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.rioendowment.com)",
+      "Bash(node -e ' *)",
+      "Bash(cp ouro-endowment.html \"C:\\\\Users\\\\Pichau\\\\Desktop\\\\Ouro\\\\index.html\")"
+    ]
+  }
+}
